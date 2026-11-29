@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiffin Run – Home-style food delivered hot</title>
+<meta name="description" content="Order home-style Indian meals from local kitchens and get them delivered in about 30 minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Tiffin Run home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#f2a900"/><path d="M9 14h16v3a8 8 0 0 1-16 0v-3zm3-4h10v2H12z" fill="#0b3d36"/></svg>
+    <span>Tiffin Run</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#signup" class="btn btn-sm">Sign up</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <h1>Dinner from a kitchen that knows your name.</h1>
+      <p>Home-style meals from cooks in your neighbourhood, at your door in about 30 minutes.</p>
+      <a class="btn" href="#menu">Order tonight&rsquo;s menu</a>
+    </div>
+    <img class="hero-img" src="images/hero-plate.svg" width="400" height="300" alt="A steel tiffin plate with a full thali meal on a dark green background">
+  </section>
+
+  <section class="section" id="how">
+    <h2>How it works</h2>
+    <div class="grid grid-3">
+      <article class="card"><h3>1. Pick your meal</h3><p>Browse today&rsquo;s menu and filter by diet, spice level or price.</p></article>
+      <article class="card"><h3>2. We cook and pack</h3><p>Your cook prepares it fresh and seals it in a heat-keeping tiffin.</p></article>
+      <article class="card"><h3>3. Eat while it&rsquo;s hot</h3><p>Track your rider live and collect at the door.</p></article>
+    </div>
+  </section>
+
+  <section class="section alt" id="menu">
+    <h2>Tonight&rsquo;s menu</h2>
+    <div class="menu-layout">
+      <aside class="filters" aria-label="Menu filters">
+        <form>
+          <fieldset><legend>Diet</legend>
+            <label><input type="checkbox" checked> Vegetarian</label>
+            <label><input type="checkbox" checked> Non-vegetarian</label>
+          </fieldset>
+          <fieldset><legend>Spice level</legend>
+            <label><input type="radio" name="spice" checked> Any</label>
+            <label><input type="radio" name="spice"> Mild</label>
+            <label><input type="radio" name="spice"> Hot</label>
+          </fieldset>
+          <label for="price">Max price</label>
+          <input id="price" type="range" min="100" max="500" value="350">
+        </form>
+      </aside>
+      <div class="grid grid-3">
+        <article class="card dish"><img loading="lazy" src="https://static.vecteezy.com/system/resources/previews/041/419/262/large_2x/ai-generated-moody-capture-of-creamy-butter-chicken-with-naan-free-photo.jpg" width="400" height="300" alt="Bowl of butter chicken in orange tomato gravy"><div class="dish-body"><h3>Butter chicken</h3><p>Smoky tandoori chicken, creamy tomato gravy, two rotis.</p><div class="row"><strong>₹320</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+        <article class="card dish"><img loading="lazy" src="https://img.magnific.com/free-psd/delicious-paneer-tikka-skewers-wooden-plate_84443-75874.jpg?semt=ais_hybrid&w=740&q=80" width="400" height="300" alt="Grilled paneer tikka cubes with green chutney"><div class="dish-body"><h3>Paneer tikka</h3><p>Charred paneer, peppers and onion with mint chutney.</p><div class="row"><strong>₹260</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+        <article class="card dish"><img loading="lazy" src="https://t4.ftcdn.net/jpg/08/52/30/21/360_F_852302108_0QNsp1eGpvvqC4OvTt3WaO5eZcLqemYn.jpg" width="400" height="300" alt="Crisp golden masala dosa folded over potato filling"><div class="dish-body"><h3>Masala dosa</h3><p>Crisp rice crepe, spiced potato, sambar and coconut chutney.</p><div class="row"><strong>₹180</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+        <article class="card dish"><img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvV6lNeOWlBLKnjzzplVBLKjdxIh3gfc6ddBs2KBj7oWjv2tSUVGjdeo87&s=10" width="400" height="300" alt="Plate of vegetable biryani with fragrant rice"><div class="dish-body"><h3>Veg biryani</h3><p>Slow-cooked basmati with seasonal vegetables and raita.</p><div class="row"><strong>₹240</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+        <article class="card dish"><img loading="lazy" src="https://media.istockphoto.com/id/1292633282/photo/chole-bhature-spicy-chick-peas-curry-also-known-as-chole-or-channa-masala-is-traditional.jpg?s=612x612&w=0&k=20&c=_RchJn069ZFAnwm6alF2VWA3VDbJnm-JIid3antsIZc=" width="400" height="300" alt="Puffed bhature served with chickpea curry"><div class="dish-body"><h3>Chole bhature</h3><p>Tangy chickpea curry with two fluffy fried breads.</p><div class="row"><strong>₹200</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+        <article class="card dish"><img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsWGLiLB5NZl2uhm26_49OpYmVM8wcOvtoQvEENi_fOKFJ2Cfo56roHFdF&s=10" width="400" height="300" alt="Dessert bowl of gulab jamun in sugar syrup"><div class="dish-body"><h3>Gulab jamun</h3><p>Four warm milk dumplings soaked in cardamom syrup.</p><div class="row"><strong>₹110</strong><a class="btn btn-sm" href="#signup">Add</a></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <h2>What neighbours say</h2>
+    <div class="grid grid-3">
+      <article class="card"><blockquote>&ldquo;The dosa arrived crisp. I didn&rsquo;t think that was possible on delivery.&rdquo;</blockquote><p class="who">Anita, Gurugram</p></article>
+      <article class="card"><blockquote>&ldquo;Tastes like my mother&rsquo;s kitchen. The weekly plan saves me every Monday.&rdquo;</blockquote><p class="who">Rohit, Sohna</p></article>
+      <article class="card"><blockquote>&ldquo;Rider was early and the biryani was still steaming.&rdquo;</blockquote><p class="who">Meera, Faridabad</p></article>
+    </div>
+  </section>
+
+  <section class="section alt" id="plans">
+    <h2>Meal plans</h2>
+    <div class="grid grid-3">
+      <article class="card plan"><h3>Single meal</h3><p class="price">₹180<small> /meal</small></p><p>Order any time, no commitment.</p></article>
+      <article class="card plan featured"><h3>Weekly tiffin</h3><p class="price">₹1,050<small> /week</small></p><p>Six lunches, free delivery, change dishes daily.</p></article>
+      <article class="card plan"><h3>Monthly tiffin</h3><p class="price">₹3,900<small> /month</small></p><p>Twenty-six meals, free delivery, pause anytime.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="signup">
+    <h2>Get your first delivery free</h2>
+    <form class="signup" action="#" method="post">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" placeholder="98765 43210" required autocomplete="tel">
+      <label for="addr">Delivery address</label>
+      <textarea id="addr" name="addr" rows="3" placeholder="House number, street, area" required></textarea>
+      <button class="btn" type="submit">Claim free delivery</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Tiffin Run. All rights reserved.</p>
+  <ul class="contact">
+    <li><a href="mailto:hello@tiffinrun.example">hello@tiffinrun.example</a></li>
+    <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+  </ul>
+  <ul class="social" aria-label="Social media">
+    <li><a href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+    <li><a href="#" aria-label="X (Twitter)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+    <li><a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+  </ul>
+</footer>
+</body>
+</html>
